@@ -1,0 +1,20 @@
+- id: generalized-bayes
+  title: "Generalized Bayesian inference"
+  short: "Posteriors built from loss functions instead of likelihoods, so inference still works when the model is wrong."
+  body: "Classical Bayesian inference assumes the model could have produced the data. Real simulators rarely can. I work on loss-based posteriors, using scoring rules and maximum mean discrepancy, that stay stable under misspecification and contaminated data."
+  project: dfetld
+- id: ensembles
+  title: "Ensemble Kalman and gradient-free sampling"
+  short: "Interacting particle methods that sample a posterior using only forward runs of a model."
+  body: "Many scientific models are black boxes with no usable gradients. Ensemble transform methods replace derivatives with statistics of the ensemble itself. I develop affine-invariant samplers of this kind and study how they behave for small ensembles and nonlinear models."
+  project: dfetld
+- id: uq
+  title: "Uncertainty in deep learning"
+  short: "Neural networks that are less sure of themselves when the input is far from what they were trained on."
+  body: "A standard network is often most confident exactly where it should not be. I use last-layer Bayesian approximations to give pre-trained networks calibrated predictive uncertainty and to flag out-of-distribution inputs."
+  project: affine
+- id: language
+  title: "Language and cognition under ambiguity"
+  short: "Bayesian treatments of neural models of how people understand sentences."
+  body: "Human comprehension is uncertain by nature: the same words can support several readings. I apply ensemble Kalman methods to the Sentence Gestalt model to ask how well probabilistic neural networks capture that uncertainty."
+  project: language

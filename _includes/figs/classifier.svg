@@ -1,0 +1,6 @@
+<svg viewBox="0 0 320 200" class="fig" role="presentation" focusable="false">
+  <path class="f-band" d="M14 150C104 136 150 104 164 96S214 40 262 10L312 44C232 70 190 104 172 112S110 168 52 196Z"/>
+  <path class="f-line" d="M30 176C110 150 150 112 168 104S226 54 290 24"/>
+  <g class="f-dot-acc"><circle cx="78" cy="58" r="3.4"/><circle cx="96" cy="74" r="3.4"/><circle cx="64" cy="82" r="3.4"/><circle cx="104" cy="50" r="3.4"/><circle cx="86" cy="96" r="3.4"/><circle cx="116" cy="80" r="3.4"/><circle cx="58" cy="62" r="3.4"/></g>
+  <g class="f-ring"><circle cx="222" cy="134" r="3.4"/><circle cx="240" cy="150" r="3.4"/><circle cx="206" cy="154" r="3.4"/><circle cx="252" cy="128" r="3.4"/><circle cx="230" cy="168" r="3.4"/><circle cx="262" cy="156" r="3.4"/><circle cx="214" cy="118" r="3.4"/></g>
+</svg>

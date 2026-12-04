@@ -1,0 +1,116 @@
+---
+title: Home
+permalink: /
+ensemble: true
+---
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">{{ site.author.role }} <span aria-hidden="true">·</span> {{ site.author.affiliation }}</p>
+      <h1 class="hero__title">Machine learning that knows what it <em>doesn&rsquo;t</em> know.</h1>
+      <p class="hero__lede">I&rsquo;m Diksha Bhandari, a mathematician and AI consultant. I build Bayesian methods that say how far a model can be trusted: ensemble samplers, inference for imperfect simulators and uncertainty estimates for neural networks.</p>
+      <div class="hero__actions">
+        <a class="btn" href="{{ '/projects/' | relative_url }}">See the projects</a>
+        <a class="btn btn--ghost" href="{{ '/research/' | relative_url }}">Read the research</a>
+      </div>
+    </div>
+    <figure class="hero__fig">
+      <canvas class="ensemble" data-ensemble role="img" aria-label="Animated plot. A cloud of 150 particles starts spread wide, the prior, then gathers into a narrow ellipse around an observation, the posterior, and follows the observation as it moves."></canvas>
+      <figcaption>
+        <span>Fig. 1 · An ensemble moving from prior to posterior.<span class="hint-hover"> Move your cursor to shift the observation; click to restart.</span></span>
+        <ul class="legend" aria-hidden="true">
+          <li><i class="is-prior"></i>Prior</li>
+          <li><i class="is-post"></i>Posterior</li>
+        </ul>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap now reveal">
+    <p class="eyebrow">Now</p>
+    <p class="now__text">I advise research teams on AI methods at the University of Potsdam&rsquo;s Center for AI in Research (AIR).</p>
+    <p class="now__sub">I completed my Ph.D. in mathematics at Potsdam in 2025. During it I worked with <strong>Bayer</strong>, <strong>MTU</strong>, <strong>Baselabs</strong> and <strong>Charité</strong> in the SFB 1294 Data Think Tanks, applying probabilistic machine learning to their problems and turning the results into recommendations they could act on.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>What I work on</h2>
+      <a class="arrow-link arrow-link--fwd" href="{{ '/research/' | relative_url }}">All research<span aria-hidden="true"> →</span></a>
+    </div>
+    <ul class="areas">
+      {%- for area in site.data.research %}
+      <li class="reveal">
+        <a class="area" href="{{ '/research/' | relative_url }}#{{ area.id }}">
+          <h3>{{ area.title }}</h3>
+          <p>{{ area.short }}</p>
+          <span class="area__go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Selected work</h2>
+      <a class="arrow-link arrow-link--fwd" href="{{ '/projects/' | relative_url }}">All projects<span aria-hidden="true"> →</span></a>
+    </div>
+    <div class="cards">
+      {%- for project in site.data.projects %}
+        {%- if project.featured %}
+          {% include project-card.html project=project %}
+        {%- endif %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Publications</h2>
+      <a class="arrow-link" href="{{ site.author.scholar }}" rel="noopener">Google Scholar<span aria-hidden="true"> ↗</span></a>
+    </div>
+    {% include pub-list.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap intro">
+    <div class="intro__photo reveal">
+      <img src="{{ '/images/about_3.jpeg' | relative_url }}" alt="Diksha Bhandari, smiling, in a pink linen shirt" width="960" height="1280" loading="lazy">
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">About</p>
+      <p class="intro__text">From Delhi to Nagpur to Potsdam, driven by one belief: understand deeply, and share generously.</p>
+      <a class="arrow-link arrow-link--fwd" href="{{ '/about/' | relative_url }}">More about me<span aria-hidden="true"> →</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Writing</h2>
+      <a class="arrow-link arrow-link--fwd" href="{{ '/writing/' | relative_url }}">All posts<span aria-hidden="true"> →</span></a>
+    </div>
+    <ul class="posts">
+      {%- for post in site.posts limit: 2 %}
+      <li class="reveal">
+        <a href="{{ post.url | relative_url }}">
+          <time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+          <h3>{{ post.title }}</h3>
+          <span class="area__go" aria-hidden="true">→</span>
+          {%- if post.description %}<p>{{ post.description }}</p>{% endif %}
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

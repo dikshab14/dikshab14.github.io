@@ -1,0 +1,24 @@
+---
+title: Writing
+permalink: /writing/
+description: "Notes on making mathematics intuitive, from probability and Bayesian thinking to real-world models."
+---
+<div class="wrap" style="padding-bottom: var(--section)">
+  <header class="page-head">
+    <p class="eyebrow">Writing</p>
+    <h1 class="page-title">Making math intuitive.</h1>
+    <p class="page-lede">Notes on probability, Bayesian thinking and how mathematical models meet the real world, written to balance rigor with accessibility.</p>
+  </header>
+  <ul class="posts" style="border-top: 1px solid var(--line)">
+    {%- for post in site.posts %}
+    <li class="reveal">
+      <a href="{{ post.url | relative_url }}">
+        <time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+        <h3>{{ post.title }}</h3>
+        <span class="area__go" aria-hidden="true">→</span>
+        {%- if post.description %}<p>{{ post.description }}</p>{% endif %}
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+</div>

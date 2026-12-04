@@ -1,0 +1,38 @@
+---
+title: Contact
+permalink: /contact/
+description: "Get in touch with Diksha Bhandari about machine learning, AI, collaborations and talks."
+---
+<div class="wrap">
+  <header class="page-head">
+    <p class="eyebrow">Contact</p>
+    <h1 class="page-title">Let&rsquo;s talk.</h1>
+    <p class="page-lede">If you&rsquo;re working on something in machine learning, AI or engineering, or you&rsquo;re looking for a collaborator, a speaker or someone to exchange ideas with, I&rsquo;d love to hear from you.</p>
+  </header>
+
+  <div class="contact-grid">
+    <form class="form reveal" action="{{ site.formspree }}" method="POST">
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" type="text" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="email">Your email</label>
+        <input id="email" type="email" name="_replyto" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="7" required></textarea>
+      </div>
+      <button class="btn" type="submit">Send message</button>
+      <p class="hint">Messages are delivered through Formspree.</p>
+    </form>
+
+    <ul class="reach reveal">
+      <li><span class="label">Email</span><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
+      <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" rel="me noopener">{{ site.author.linkedin }}</a></li>
+      <li><span class="label">GitHub</span><a href="https://github.com/{{ site.author.github }}" rel="me noopener">{{ site.author.github }}</a></li>
+      <li><span class="label">Based in</span><span style="font-family: var(--font-display); font-size: 1.35rem">{{ site.author.location }}</span></li>
+    </ul>
+  </div>
+</div>

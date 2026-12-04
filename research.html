@@ -1,0 +1,49 @@
+---
+title: Research
+permalink: /research/
+description: "Research on generalized Bayesian inference, ensemble Kalman methods, uncertainty in deep learning and language models."
+---
+<div class="wrap">
+  <header class="page-head">
+    <p class="eyebrow">Research</p>
+    <h1 class="page-title">Inference that holds up when the model is imperfect.</h1>
+    <p class="page-lede">My work combines applied mathematics, statistical inference and deep learning. The common thread is uncertainty: measuring it honestly, and making models that behave sensibly when their assumptions fail.</p>
+  </header>
+
+  {%- for area in site.data.research %}
+  {%- assign related = site.data.projects | where: "id", area.project | first %}
+  <section class="topic reveal" id="{{ area.id }}">
+    <h2>{{ area.title }}</h2>
+    <div>
+      <p class="topic__short">{{ area.short }}</p>
+      <p class="topic__body">{{ area.body }}</p>
+      {%- if related %}
+      <p><a class="arrow-link arrow-link--fwd" href="{{ '/projects/' | relative_url }}#{{ related.id }}">Project: {{ related.title }}<span aria-hidden="true"> →</span></a></p>
+      {%- endif %}
+    </div>
+  </section>
+  {%- endfor %}
+</div>
+
+<section class="section" id="publications">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Publications</h2>
+      <a class="arrow-link" href="{{ site.author.scholar }}" rel="noopener">Google Scholar<span aria-hidden="true"> ↗</span></a>
+    </div>
+    {% include pub-list.html %}
+  </div>
+</section>
+
+<section class="section" id="talks">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Conferences and workshops</h2>
+    </div>
+    <ul class="rows">
+      {%- for talk in site.data.talks %}
+      <li class="reveal"><span class="meta">{{ talk.date }}</span><span><strong>{% if talk.url %}<a href="{{ talk.url }}" rel="noopener">{{ talk.event }}</a>{% else %}{{ talk.event }}{% endif %}</strong>, {{ talk.place }}{% if talk.note %}<br>{{ talk.note }}{% endif %}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

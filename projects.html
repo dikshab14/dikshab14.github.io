@@ -1,0 +1,29 @@
+---
+title: Projects
+permalink: /projects/
+description: "Research code and applied machine learning projects by Diksha Bhandari."
+---
+{%- assign research = site.data.projects | where: "kind", "research" -%}
+{%- assign applied = site.data.projects | where: "kind", "applied" -%}
+<div class="wrap">
+  <header class="page-head">
+    <p class="eyebrow">Projects</p>
+    <h1 class="page-title">Research code and applied machine learning.</h1>
+    <p class="page-lede">Methods from my papers, plus hands-on work in computer vision and sequence modelling. Every project links to its code.</p>
+  </header>
+
+  <div class="section-head">
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">All<sup>{{ site.data.projects | size }}</sup></button>
+      <button class="chip" type="button" data-filter="research" aria-pressed="false">Research<sup>{{ research | size }}</sup></button>
+      <button class="chip" type="button" data-filter="applied" aria-pressed="false">Applied ML<sup>{{ applied | size }}</sup></button>
+    </div>
+    <p class="visually-hidden" role="status" data-filter-status></p>
+  </div>
+
+  <div class="cards" style="padding-bottom: var(--section)">
+    {%- for project in site.data.projects %}
+      {% include project-card.html project=project detail=true %}
+    {%- endfor %}
+  </div>
+</div>

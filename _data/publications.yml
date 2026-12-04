@@ -1,0 +1,32 @@
+- title: "Derivative-Free Ensemble Transform Langevin Dynamics: Robust Inference for Misspecified Simulators"
+  authors: "Diksha Bhandari"
+  venue: "NeurIPS 2026, Sim2Science: ML with Imperfect Scientific Models"
+  year: 2026
+  links:
+    - { label: "Paper", url: "https://openreview.net/forum?id=zqbVk3rh5N" }
+    - { label: "Code", url: "https://github.com/dikshab14/dfetld-sim2science" }
+
+- title: "An ensemble transform approach to uncertainty in the Sentence Gestalt model of language comprehension"
+  authors: "Diksha Bhandari, Alessandro Lopopolo, Milena Rabovsky, Sebastian Reich"
+  venue: "Journal of Mathematical Psychology"
+  year: 2026
+  links:
+    - { label: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S0022249626000362" }
+    - { label: "Preprint", url: "https://arxiv.org/abs/2505.02590" }
+    - { label: "Code", url: "https://github.com/dikshab14/nlp_enkf" }
+
+- title: "Gradient-free ensemble transform methods for generalized Bayesian inference in generative models"
+  authors: "Diksha Bhandari, Sebastian Reich"
+  venue: "arXiv preprint arXiv:2601.00760"
+  year: 2026
+  links:
+    - { label: "Preprint", url: "https://arxiv.org/abs/2601.00760" }
+    - { label: "Code", url: "https://github.com/dikshab14/Gradient_free_ETLD" }
+
+- title: "Affine invariant ensemble transform methods to improve predictive uncertainty in neural networks"
+  authors: "Diksha Bhandari, Jakiw Pidstrigach, Sebastian Reich"
+  venue: "Foundations of Data Science, 7(2): 581–616"
+  year: 2025
+  links:
+    - { label: "Paper", url: "https://www.aimsciences.org/article/doi/10.3934/fods.2024040" }
+    - { label: "Code", url: "https://github.com/dikshab14/Bayesian_logistic_regression" }

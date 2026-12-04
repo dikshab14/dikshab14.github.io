@@ -2,7 +2,7 @@
 title: "Welcome to my blog: making math intuitive"
 date: 2025-01-10
 categories: [Blog]
-author_profile: false
+description: "Why I started this blog: mathematics is a language anyone can understand when it is explained with clarity and purpose."
 ---
 
 Hello and thank you for stopping by!

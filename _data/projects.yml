@@ -1,0 +1,60 @@
+- id: dfetld
+  title: "Robust inference for simulators that are wrong"
+  kind: research
+  year: 2026
+  featured: true
+  fig: simulator
+  summary: "Gradient-free ensemble transform methods sample generalized Bayesian posteriors using only forward runs of a simulator. They stay reliable when the simulator is misspecified or the data are contaminated."
+  detail: "More than 80% better computational efficiency than baseline methods. Tested on the stochastic Lorenz '96 system, contaminated location models and a misspecified SIR epidemic model. Presented at NeurIPS 2026."
+  tags: ["Generalized Bayes", "MMD", "Likelihood-free", "NumPy"]
+  links:
+    - { label: "NeurIPS paper", url: "https://openreview.net/forum?id=zqbVk3rh5N" }
+    - { label: "Preprint", url: "https://arxiv.org/abs/2601.00760" }
+    - { label: "Code", url: "https://github.com/dikshab14/dfetld-sim2science" }
+
+- id: language
+  title: "Uncertainty in models of human language comprehension"
+  kind: research
+  year: 2026
+  featured: true
+  fig: language
+  summary: "Ensemble Kalman methods give the Sentence Gestalt model, a neural network model of how people understand sentences, a measure of its own uncertainty. The Bayesian model is less overconfident on sentences it finds surprising."
+  detail: "Published in the Journal of Mathematical Psychology. Improved uncertainty-aware decision making by about 30%, at lower training cost."
+  tags: ["Ensemble Kalman filter", "NLP", "Cognitive modelling", "TensorFlow"]
+  links:
+    - { label: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S0022249626000362" }
+    - { label: "Preprint", url: "https://arxiv.org/abs/2505.02590" }
+    - { label: "Code", url: "https://github.com/dikshab14/nlp_enkf" }
+
+- id: affine
+  title: "Better predictive uncertainty for neural networks"
+  kind: research
+  year: 2025
+  featured: true
+  fig: classifier
+  summary: "Affine-invariant ensemble transform methods turn the last layer of any pre-trained network into a Bayesian model. Predictions become less confident away from the training data, which is where they should be."
+  detail: "Published in Foundations of Data Science with Jakiw Pidstrigach and Sebastian Reich. Compared against Laplace approximation, deep ensembles and maximum likelihood."
+  tags: ["Bayesian deep learning", "Out-of-distribution", "PyTorch"]
+  links:
+    - { label: "Paper", url: "https://www.aimsciences.org/article/doi/10.3934/fods.2024040" }
+    - { label: "Code", url: "https://github.com/dikshab14/Bayesian_logistic_regression" }
+
+- id: bees
+  title: "Counting bees from dot annotations"
+  kind: applied
+  year: 2026
+  fig: bees
+  summary: "Two independent deep learning solutions to an object-counting challenge: a U-Net approach and a YOLO detector trained on boxes derived from centroid dots. The write-up compares when each one works best."
+  tags: ["Computer vision", "U-Net", "YOLO", "PyTorch"]
+  links:
+    - { label: "Code", url: "https://github.com/dikshab14/counting_bees" }
+
+- id: frames
+  title: "Next-frame prediction"
+  kind: applied
+  year: 2026
+  fig: frames
+  summary: "A PyTorch model that predicts the next frame of a sequence, with a notebook covering data exploration, training, evaluation and example predictions."
+  tags: ["Video prediction", "PyTorch", "Jupyter"]
+  links:
+    - { label: "Code", url: "https://github.com/dikshab14/Next-frame-predictor" }

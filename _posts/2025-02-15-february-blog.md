@@ -1,12 +1,10 @@
 ---
-title: "What is Bayesian approach ?"
+title: "What is the Bayesian approach?"
 date: 2025-02-15
 categories: [Blog]
-author_profile: false
+description: "A principled way to reason under uncertainty: start with a prior, update it with data and arrive at a posterior."
 ---
 
-
-**What is the Bayesian Approach?**
 
 The Bayesian approach is a principled framework for reasoning under uncertainty. It is grounded in Bayes’ theorem, which provides a way to update our beliefs in light of new evidence. Rather than treating model parameters as fixed, the Bayesian paradigm models them as random variables, characterized by probability distributions that capture our uncertainty.
 

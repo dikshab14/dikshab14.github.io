@@ -1,0 +1,22 @@
+{%- assign p = include.project -%}
+<article class="card reveal" data-kind="{{ p.kind }}" id="{{ p.id }}">
+  <div class="card__fig" aria-hidden="true">{% include figs/{{ p.fig }}.svg %}</div>
+  <div class="card__body">
+    <p class="meta">{% if p.kind == 'research' %}Research{% else %}Applied ML{% endif %} <span aria-hidden="true">·</span> {{ p.year }}</p>
+    <h3 class="card__title">{{ p.title }}</h3>
+    <p>{{ p.summary }}</p>
+    {%- if include.detail and p.detail %}
+    <p class="card__detail">{{ p.detail }}</p>
+    {%- endif %}
+    {%- if include.detail %}
+    <ul class="tags" aria-label="Methods and tools">
+      {%- for t in p.tags %}<li>{{ t }}</li>{% endfor -%}
+    </ul>
+    {%- endif %}
+    <p class="card__links">
+      {%- for l in p.links %}
+      <a class="arrow-link" href="{{ l.url }}" rel="noopener">{{ l.label }}<span aria-hidden="true"> ↗</span></a>
+      {%- endfor %}
+    </p>
+  </div>
+</article>

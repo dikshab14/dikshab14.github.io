@@ -1,0 +1,19 @@
+<ol class="pubs">
+  {%- for pub in site.data.publications %}
+  <li class="pub reveal">
+    <p class="meta">{{ pub.year }}</p>
+    <div>
+      <h3 class="pub__title">{{ pub.title }}</h3>
+      {%- if pub.authors %}
+      <p class="pub__authors">{{ pub.authors | replace: "Diksha Bhandari", "<strong>Diksha Bhandari</strong>" }}</p>
+      {%- endif %}
+      <p class="pub__venue"{% unless pub.authors %} style="margin-top: 10px"{% endunless %}>{{ pub.venue }}</p>
+      <p class="card__links">
+        {%- for l in pub.links %}
+        <a class="arrow-link" href="{{ l.url }}" rel="noopener">{{ l.label }}<span aria-hidden="true"> ↗</span></a>
+        {%- endfor %}
+      </p>
+    </div>
+  </li>
+  {%- endfor %}
+</ol>

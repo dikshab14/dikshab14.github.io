@@ -1,22 +1,19 @@
-{% include base_path %}
-
-{% if site.author.github or site.author.bitbucket or site.atom_feed.hide != true %}
-<div class="page__footer-follow">
-  <ul class="social-icons">
-    {% if site.data.ui-text[site.locale].follow_label %}
-      <li><strong>{{ site.data.ui-text[site.locale].follow_label }}</strong></li>
-    {% endif %}
-    {% if site.author.github %}
-      <li><a href="http://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
-    {% endif %}
-    {% if site.author.bitbucket %}
-      <li><a href="http://bitbucket.org/{{ site.author.bitbucket }}"><i class="fab fa-bitbucket" aria-hidden="true"></i> Bitbucket</a></li>
-    {% endif %}
-  </ul>
-</div>
-{% endif %}
-
-<div class="page__footer-copyright">
-  &copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}, {{ site.data.ui-text[site.locale].powered_by | default: "Powered by" }} <a href="http://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.<br />Website development supported by <a href="https://openai.com/chatgpt" target="_blank" rel="nofollow">ChatGPT</a>.
-  Site last updated {{ "now" | date: '%Y-%m-%d' }}
-</div>
+<footer class="site-footer">
+  <div class="wrap">
+    {%- unless page.url == '/contact/' %}
+    <div class="site-footer__cta reveal">
+      <p class="eyebrow">Contact</p>
+      <p class="site-footer__line">Working on something where uncertainty matters? <a href="{{ '/contact/' | relative_url }}">Let&rsquo;s talk<span aria-hidden="true"> →</span></a></p>
+    </div>
+    {%- endunless %}
+    <div class="site-footer__bottom">
+      <p>© {{ 'now' | date: '%Y' }} {{ site.author.name }} · {{ site.author.location }}</p>
+      <ul class="site-footer__links">
+        <li><a href="https://github.com/{{ site.author.github }}" rel="me noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" rel="me noopener">LinkedIn</a></li>
+        <li><a href="{{ site.author.scholar }}" rel="me noopener">Google Scholar</a></li>
+        <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>

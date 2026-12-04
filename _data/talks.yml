@@ -1,0 +1,48 @@
+- event: "NeurIPS 2026"
+  note: "Sim2Science: ML with Imperfect Scientific Models"
+  place: "Paris, France"
+  date: "12/2026"
+  year: 2026
+- event: "Bayesian Inference in Stochastic Processes"
+  place: "Milan, Italy"
+  date: "05/2025"
+  year: 2025
+  url: "https://bisp14.imati.cnr.it/home_page.php"
+- event: "The Numerical Brain Workshop"
+  note: "Forward and inverse problems in neuroscience applications"
+  place: "Amsterdam, Netherlands"
+  date: "10/2024"
+  year: 2024
+  url: "https://www.amsterdam-dynamics.nl/the-numerical-brain/"
+- event: "CLIMADEMIC Summer School"
+  note: "Centre for Artificial Intelligence in Public Health Research (ZKI-PH), Robert Koch Institute"
+  place: "Berlin, Germany"
+  date: "07/2024"
+  year: 2024
+  url: "https://www.rki.de/SharedDocs/Termine/EN/ZKI-PH/CLIMADEMIC_Summer_School_07-2024.html"
+- event: "Amazon StatML Workshop 2024"
+  place: "Berlin, Germany"
+  date: "04/2024"
+  year: 2024
+- event: "International Symposium on Data Assimilation"
+  note: "ISDA 2023"
+  place: "Bologna, Italy"
+  date: "10/2023"
+  year: 2023
+  url: "https://eventi.unibo.it/isda2023"
+- event: "Modern Approaches in SPDEs and Data Assimilation"
+  place: "Sibiu, Romania"
+  date: "07/2023"
+  year: 2023
+  url: "https://www.imperial.ac.uk/events/153369/modern-approaches-in-spdes-data-assimilation/"
+- event: "The mathematical foundations of data-driven engineering"
+  note: "Isaac Newton Institute for Mathematical Sciences, University of Cambridge"
+  place: "Cambridge, UK"
+  date: "01/2023"
+  year: 2023
+  url: "https://www.newton.ac.uk/seminar/39642/"
+- event: "StatMathAppli 2022"
+  place: "Fréjus, France"
+  date: "08/2022"
+  year: 2022
+  url: "https://statmathappli.mathnum.inrae.fr/fr"

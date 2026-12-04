@@ -1,0 +1,5 @@
+<svg viewBox="0 0 320 200" class="fig" role="presentation" focusable="false">
+  <rect class="f-line" x="28" y="24" width="264" height="152" rx="8"/>
+  <g class="f-dot-pri"><circle cx="62" cy="58" r="3.4"/><circle cx="96" cy="126" r="3.4"/><circle cx="120" cy="74" r="3.4"/><circle cx="148" cy="142" r="3.4"/><circle cx="166" cy="52" r="3.4"/><circle cx="188" cy="104" r="3.4"/><circle cx="214" cy="150" r="3.4"/><circle cx="232" cy="68" r="3.4"/><circle cx="258" cy="118" r="3.4"/><circle cx="74" cy="152" r="3.4"/><circle cx="268" cy="48" r="3.4"/><circle cx="136" cy="108" r="3.4"/></g>
+  <g class="f-acc"><rect x="52" y="48" width="20" height="20" rx="3"/><rect x="110" y="64" width="20" height="20" rx="3"/><rect x="178" y="94" width="20" height="20" rx="3"/><rect x="222" y="58" width="20" height="20" rx="3"/><rect x="138" y="132" width="20" height="20" rx="3"/></g>
+</svg>

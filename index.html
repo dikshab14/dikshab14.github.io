@@ -75,7 +75,9 @@ ensemble: true
   <div class="wrap">
     <div class="section-head reveal">
       <h2>Publications</h2>
+      {%- if site.author.scholar and site.author.scholar != "" %}
       <a class="arrow-link" href="{{ site.author.scholar }}" rel="noopener">Google Scholar<span aria-hidden="true"> ↗</span></a>
+      {%- endif %}
     </div>
     {% include pub-list.html %}
   </div>

@@ -15,7 +15,9 @@ author:
   email: "db141097@gmail.com"
   github: "dikshab14"
   linkedin: "diksha-bhandari"
-  scholar: "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  # Google Scholar profile URL, e.g. "https://scholar.google.com/citations?user=XXXXXXXXXXXX".
+  # Leave empty to hide the Scholar links on the site.
+  scholar: "https://scholar.google.com/citations?user=4CprtyQAAAAJ&hl=en"
   cv: "/files/Diksha-Bhandari-Resume.pdf"
 
 # Contact form endpoint

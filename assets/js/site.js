@@ -40,7 +40,7 @@
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && navBtn.getAttribute('aria-expanded') === 'true') { setNav(false); navBtn.focus(); }
     });
-    window.matchMedia('(min-width: 901px)').addEventListener('change', function () { setNav(false); });
+    window.matchMedia('(min-width: 56.3125em)').addEventListener('change', function () { setNav(false); });
   }
 
   /* Scroll reveals, staggered within each group */
